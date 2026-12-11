@@ -15,4 +15,6 @@ def help():
         current = color
     print(cost)
 help()
-# Answer - 3963
+# Answer - 3397
+#Part 2
+#I am a bit confused at 11:36 PM on this December night. 
